@@ -2,7 +2,7 @@ Alice has a 3d printer.
 
 Alice wants to rent her printer.
 
-Alice goes to example.com and is presented with a nice interface where he can add a rent offer with her ethereum keystore and printer capabilities.
+Alice goes to example.com and is presented with a nice interface where she can add a rent offer with her ethereum keystore and printer capabilities.
 
 Bob has no 3d printer.
 
