@@ -14,6 +14,7 @@
     - ProductFinished
     - ProductExchanged
   - address buyer
+  - price
   - giveNotation()
   - 
   
