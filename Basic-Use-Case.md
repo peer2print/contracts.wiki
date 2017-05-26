@@ -22,6 +22,8 @@ Alice goes to example.com to announce that she made the object.
 
 Alice and bob arrange a meeted on example.com
 
-Alice and bob meet at an internet cafe and exchange the item.
+Alice and bob meet somewhere and exchange the item.
 
 Bob goes to example.com and marks that he exchanged the item which pays for the reminder of the objects value.
+
+(And they lived happily ever after)
