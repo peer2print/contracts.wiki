@@ -1,11 +1,11 @@
-Bob has a 3d printer
+Alice has a 3d printer.
 
-Bob wants to rent his print
+Alice wants to rent her printer.
 
-Bob goes to examplerenter.com and is presented with a nice interface where he can add a rent offer with his ethereum keystore and printer cababilities
+Alice goes to examplerenter.com and is presented with a nice interface where he can add a rent offer with her ethereum keystore and printer capabilities.
 
-Alice wants has no 3d printer
+Bob has no 3d printer.
 
-Alice wants a plastic fork
+Bob wants a plastic fork.
 
-Alice goes to examplebuyer.com and is presendet with a nice interface where she can select objects or import a 3d file. She selects her fork and add her ethereum keystore and click buy
+Bob goes to examplebuyer.com and is presented with a nice interface where he can select objects or import a 3d file. He selects his fork and add his ethereum keystore and click request.
