@@ -1,11 +1,12 @@
 # User stories
 
 ## Business
-* As a Buyer, I want to add a Product request with a fixed price (Done)
+* [MVP] As a Buyer, I want to add a Product request with a fixed price (Done)
 * As a Producer, I want to get the Products list so that I can print one of them
 * As a Buyer, I want to add a Product request and submit a Product file
 * As a Buyer, I want to add a Product request with an estimated price based on the submitted file
 * As a Producer, I want to connect my printer to my computer to easily print a Product request
+* As a Buyer/Producer, I want to have a fucking nice UI
 * As a Buyer/Producer, I want to login to the app without launching any Ethereum node
 
 ### TODO Next
