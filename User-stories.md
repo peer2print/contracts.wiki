@@ -1,0 +1,17 @@
+# User stories
+
+## Business
+* As a Buyer, I want to add a Product request with a fixed price (Done)
+* As a Producer, I want to get the Products list so that I can print one of them
+* As a Buyer, I want to add a Product request and submit a Product file
+* As a Buyer, I want to add a Product request with an estimated price based on the submitted file
+* As a Producer, I want to connect my printer to my computer to easily print a Product request
+* As a Buyer/Producer, I want to login to the app without launching any Ethereum node
+
+### TODO Next
+* As a Producer, I want to add an Offer
+* As a Buyer, I want to fetch the Producers' offers
+
+## Technical
+* As a developer, I want to develop the UI without painful libs to build and so
+* As a developer, I want to test my app on the Eth testnet
